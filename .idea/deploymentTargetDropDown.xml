@@ -2,7 +2,80 @@
 <project version="4">
   <component name="deploymentTargetDropDown">
     <value>
+      <entry key="CourseItemCardPreview">
+        <State />
+      </entry>
+      <entry key="CourseItemInStudentTablePreview">
+        <State />
+      </entry>
+      <entry key="StudentTableCourseCardPreview">
+        <State />
+      </entry>
+      <entry key="StudentTableItemCardRowCourseCodeAndTypePreview">
+        <State />
+      </entry>
+      <entry key="TimeRangeTablePreview">
+        <State />
+      </entry>
       <entry key="app">
+        <State>
+          <runningDeviceTargetSelectedWithDropDown>
+            <Target>
+              <type value="RUNNING_DEVICE_TARGET" />
+              <deviceKey>
+                <Key>
+                  <type value="VIRTUAL_DEVICE_PATH" />
+                  <value value="C:\Users\mahdy\.android\avd\Pixel_8_API_30.avd" />
+                </Key>
+              </deviceKey>
+            </Target>
+          </runningDeviceTargetSelectedWithDropDown>
+          <timeTargetWasSelectedWithDropDown value="2024-05-12T23:57:57.691376700Z" />
+        </State>
+      </entry>
+      <entry key="auth.data">
+        <State />
+      </entry>
+      <entry key="auth.domail">
+        <State />
+      </entry>
+      <entry key="auth.ui">
+        <State />
+      </entry>
+      <entry key="core.data">
+        <State />
+      </entry>
+      <entry key="core.ui">
+        <State />
+      </entry>
+      <entry key="home.data">
+        <State />
+      </entry>
+      <entry key="home.domain">
+        <State />
+      </entry>
+      <entry key="home.ui">
+        <State />
+      </entry>
+      <entry key="mycourses.data">
+        <State />
+      </entry>
+      <entry key="mycourses.domain">
+        <State />
+      </entry>
+      <entry key="mycourses.ui">
+        <State />
+      </entry>
+      <entry key="navigation">
+        <State />
+      </entry>
+      <entry key="services.data">
+        <State />
+      </entry>
+      <entry key="services.domain">
+        <State />
+      </entry>
+      <entry key="services.ui">
         <State />
       </entry>
     </value>

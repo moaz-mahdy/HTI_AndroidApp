@@ -1,5 +1,7 @@
 package com.example.htiapp
 
+import android.content.Context
+import android.content.SharedPreferences
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -11,12 +13,24 @@ import androidx.navigation.NavHostController
 import androidx.navigation.compose.rememberNavController
 import com.example.htiapp.ui.theme.HtiAppTheme
 import com.example.navigation.buttomnav.MainScreenView
+import dagger.hilt.android.AndroidEntryPoint
 
+@AndroidEntryPoint
 class MainActivity : ComponentActivity() {
 
     private lateinit var navController: NavHostController
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+
+        val isUSerLogin = false
+        val startDestination = if (isUSerLogin) "HomeScreen" else "LoginScreen"
+
+//        saveUserIdInSharedPreferences()
+//        getSharedPreferencesInstance()
+//
+//        val startDestination = if(getSharedPreferencesInstance() == null) "LoginScreen" else "HomeScreen"
+
         setContent {
             navController = rememberNavController()
             HtiAppTheme {
@@ -25,7 +39,7 @@ class MainActivity : ComponentActivity() {
                     modifier = Modifier.fillMaxSize(),
                     color = MaterialTheme.colorScheme.background
                 ) {
-                    MainScreenView()
+                    MainScreenView(startDestination)
                 }
             }
         }

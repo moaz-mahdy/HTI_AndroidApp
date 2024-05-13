@@ -13,16 +13,18 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import com.example.authui.screen.LoginScreen
 import com.example.homeui.screen.HomeScreen
 import com.example.mycoursesui.screen.MyCoursesScreen
-import com.example.navigation.navigations.navigateToHome
+import com.example.servicesui.courses.AllCoursesScreen
 import com.example.servicesui.screen.ServicesScreen
 
 @Composable
-fun NavigationGraph(navController: NavHostController) {
+fun NavigationGraph(
+    navController: NavHostController,
+    startDestination: String
+) {
+
 
     val navBackStackEntry by navController.currentBackStackEntryAsState()
     val currentRoute = navBackStackEntry?.destination?.route
-    val isUSerLogin = false
-    val startDestination = if (isUSerLogin) "HomeScreen" else "LoginScreen"
 
     val bottomNavItems = listOf("HomeScreen", "MyCoursesScreen", "ServicesScreen")
 
@@ -50,10 +52,13 @@ fun NavigationGraph(navController: NavHostController) {
                     MyCoursesScreen()
                 }
                 composable(route = "ServicesScreen") {
-                    ServicesScreen()
+                    ServicesScreen(navController)
                 }
                 composable(route = "LoginScreen") {
-                    LoginScreen { navigateToHome(navController) }
+                    LoginScreen(navController)
+                }
+                composable(route = "AllCoursesScreen") {
+                    AllCoursesScreen()
                 }
             }
         }

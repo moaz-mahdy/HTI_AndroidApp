@@ -18,7 +18,7 @@ fun AuthImage() {
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         Image(
-            painter = painterResource(id = R.drawable.login_image),
+            painter = painterResource(id = R.drawable.logo),
             contentDescription = "Login Screen Main Image",
         )
     }

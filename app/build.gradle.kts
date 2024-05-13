@@ -1,6 +1,8 @@
 plugins {
-    alias(libs.plugins.androidApplication)
-    alias(libs.plugins.jetbrainsKotlinAndroid)
+    id("com.android.application")
+    id("org.jetbrains.kotlin.android")
+    id("com.google.dagger.hilt.android")
+    kotlin("kapt")
 }
 
 android {
@@ -69,8 +71,31 @@ dependencies {
 
     implementation(project(":navigation"))
     implementation(project(":auth:ui"))
+    implementation(project(":core:data"))
+    implementation(project(":services:data"))
+    implementation(project(":mycourses:data"))
+    implementation(project(":auth:data"))
+    implementation(project(":services:domain"))
+    implementation(project(":services:ui"))
+    implementation(project(":core:domain"))
+    implementation(project(":core:ui"))
 
     // compose navigation
     implementation(libs.compose.navigation)
     implementation("androidx.compose.material:material:1.4.2")
+    implementation("androidx.hilt:hilt-navigation-compose:1.0.0")
+
+    // Retrofit
+    implementation(libs.retrofit)
+    implementation(libs.gson)
+    implementation(libs.gson.converter)
+
+    //hilt
+    implementation(libs.hilt.android)
+    implementation(libs.hilt.navigation)
+    kapt(libs.hilt.android.compiler)
+    implementation("androidx.navigation:navigation-common-ktx:2.5.3")
+
+    // coroutines
+    implementation(libs.coroutines.android)
 }

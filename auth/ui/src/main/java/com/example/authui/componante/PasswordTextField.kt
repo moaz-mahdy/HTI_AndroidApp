@@ -31,11 +31,16 @@ import com.example.authui.R
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun PasswordTextField(
+    isError: Boolean,
     onValueChange: (String) -> Unit,
 ) {
     var password by rememberSaveable { mutableStateOf("") }
     var passwordVisible by rememberSaveable { mutableStateOf(false) }
     var isPasswordError by remember { mutableStateOf(false) }
+
+    if (isError) {
+        isPasswordError = true
+    }
 
     OutlinedTextField(
         value = password,
@@ -79,11 +84,6 @@ fun PasswordTextField(
             }
 
             if (isPasswordError) {
-                Icon(
-                    painter = painterResource(id = R.drawable.ic_error),
-                    contentDescription = "Error",
-                    tint = Color.Red
-                )
                 Text("Field cannot be empty", color = Color.Red)
             }
         },

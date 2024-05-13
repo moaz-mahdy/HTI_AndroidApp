@@ -8,9 +8,10 @@ import androidx.navigation.compose.rememberNavController
 @SuppressLint("UnusedMaterial3ScaffoldPaddingParameter")
 @Composable
 fun MainScreenView(
+    startDestination: String
 ){
     val navController = rememberNavController()
     Scaffold {
-        NavigationGraph(navController = navController)
+        NavigationGraph(navController = navController, startDestination)
     }
 }
